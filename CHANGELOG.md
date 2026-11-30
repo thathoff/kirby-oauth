@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.0.1](https://github.com/thathoff/kirby-oauth/compare/v4.0.0...v4.0.1) (2026-11-30)
+
+
+### CI
+
+* update github actions to node 24 ([4144d6f](https://github.com/thathoff/kirby-oauth/commit/4144d6f2a3d2eaa746656665d9c4faa1205e0c4e))
+
 ## [4.0.0](https://github.com/thathoff/kirby-oauth/compare/v3.6.0...v4.0.0) (2026-11-25)
 
 
